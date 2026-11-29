@@ -40,6 +40,7 @@
 <img src="https://img.shields.io/badge/GitHub_Actions-0b1220?style=for-the-badge&logo=githubactions&logoColor=22d3ee"/>
 <img src="https://img.shields.io/badge/Power_Apps-0b1220?style=for-the-badge&logo=powerapps&logoColor=a78bfa"/>
 <img src="https://img.shields.io/badge/SharePoint-0b1220?style=for-the-badge&logo=microsoftsharepoint&logoColor=22d3ee"/>
+<img src="https://img.shields.io/badge/Supabase-0b1220?style=for-the-badge&logo=supabase&logoColor=2dc653"/>
 
 **Apps & Web**<br/>
 <img src="https://img.shields.io/badge/HTML5-0b1220?style=for-the-badge&logo=html5&logoColor=e08a3c"/>
@@ -53,6 +54,10 @@
 <img src="assets/divider.svg" width="100%"/>
 
 ## 🚀 Proyectos destacados
+
+<p align="center">
+  <a href="https://github.com/Monokhan/Sof.ia-Contratos---Control-de-Contratos"><img src="assets/card-sofia-contratos.svg" width="70%" alt="Sof.ia Contratos — control de contratos multiempresa"/></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Monokhan/Gestion-de-Ruta"><img src="assets/card-ruta.svg" width="49%" alt="Gestión de Ruta"/></a>
