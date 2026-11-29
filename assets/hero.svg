@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Marcelo Reinoso · @Monokhan — Control de gestión, datos, automatización con IA, minería e infraestructura vial">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Marcelo Reinoso · @Monokhan — Ingeniero en Minas y ciencia de datos, ETL y Power BI, automatización con IA, minería e infraestructura vial">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b14"/><stop offset=".55" stop-color="#0b1220"/><stop offset="1" stop-color="#140d08"/></linearGradient>
     <radialGradient id="pitfill" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#e08a3c"/></radialGradient>
@@ -97,8 +97,8 @@
   <text class="mono" x="64" y="96" font-size="17" fill="#22d3ee">&gt; hola, mundo · soy<tspan class="cursor"> ▌</tspan></text>
   <text class="sans" x="60" y="170" font-size="68" font-weight="800" letter-spacing="1" fill="url(#name)">MARCELO REINOSO</text>
   <text class="mono" x="64" y="208" font-size="18" fill="#8b98ad">@Monokhan · Santiago, Chile</text>
-  <text class="role r0" x="64" y="262">Control de gestión &amp; contratos</text>
-<text class="role r1" x="64" y="262">Datos · ETL · Power BI</text>
+  <text class="role r0" x="64" y="262">Ingeniero en Minas + Data Science</text>
+<text class="role r1" x="64" y="262">Datos · ETL · Power BI · ML</text>
 <text class="role r2" x="64" y="262">Automatización con IA — Sof.ia</text>
 <text class="role r3" x="64" y="262">Minería &amp; infraestructura vial</text>
   <polyline class="spark" points="64,340 102,334 140,338 178,326 216,330 254,318 292,324 330,312 368,320 406,308 444,314 482,304" fill="none" stroke="url(#spark)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Marcelo Reinoso · @Monokhan — Control de gestión, datos, automatización con IA, minería e infraestructura vial"/>
+<img src="assets/hero.svg" width="100%" alt="Marcelo Reinoso · @Monokhan — Ingeniero en Minas y ciencia de datos, ETL y Power BI, automatización con IA, minería e infraestructura vial"/>
 
 <br/>
 
@@ -15,7 +15,7 @@
 ## ⚡ Sobre mí
 
 <div align="center">
-<img src="assets/terminal.svg" width="760" alt="whoami: control de gestión y contratos en una concesión vial; pipelines ETL, dashboards Power BI y Power Apps; fundador de Sof.ia; Importa; ingeniería minera en Python"/>
+<img src="assets/terminal.svg" width="760" alt="whoami: ingeniero en minas y técnico en metalurgia; diplomado en Big Data y ML; magíster en ciencia de datos en curso; ingeniero de gestión de ruta en concesión vial (ETL, Power BI, Power Apps); KAM minero en izaje de alto tonelaje; fundador de Sof.ia"/>
 </div>
 
 <img src="assets/divider.svg" width="100%"/>
